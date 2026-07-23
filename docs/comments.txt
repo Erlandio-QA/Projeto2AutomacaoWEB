@@ -1,0 +1,12 @@
+Comandos usados:
+
+npm init -y
+npm install -D playwright @playwright/test
+npx playwright install
+npm install --save-dev @cucumber/cucumber
+npm install --save-dev playwright
+
+Rodar teste:
+npx playwright test --headed //simples
+npx cucumber-js // bdd
+npx cucumber-js --profile simples
